@@ -1,6 +1,17 @@
+1.ESCAPE SEQUENCE
 public class Main
 {
 	public static void main(String[] args) {
 		System.out.println("mathumitha");
 	}
+}
+2.
+ import java.util.*;
+class Main 
+{ 
+    public static void main(String[] args){
+        Scanner obj=new Scanner(System.in);
+        int a=obj.nextInt();
+        System.out.print(a%10);
+    }
 }
