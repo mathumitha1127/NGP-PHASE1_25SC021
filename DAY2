@@ -5,7 +5,7 @@ public class Main
 		System.out.println("mathumitha");
 	}
 }
-2.
+2.unit digit
  import java.util.*;
 class Main 
 { 
@@ -42,7 +42,7 @@ class Main
         }
     }
 }
-4. a is zero or postive and give number
+5. a is zero or postive and give number
 import java.util.*;
 public class Main
 {
@@ -62,3 +62,73 @@ public class Main
         
     }
 }    
+6.
+import java.util.*;
+public class Main
+{
+    public static  void main (String[]args){
+        Scanner sc = new Scanner(System.in);
+        int a= sc.nextInt();
+        if (a%3==0){
+            System.out.print("divisible by 3");
+        }
+        else {
+            int x=a%3;
+             System.out.print("not dividible by 3 and remainder is "+x);
+         }
+             
+        
+    }
+}
+7.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        char a=sc.next().charAt(2);
+        System.out.print(a);
+       
+    }
+}
+8.if number divisible by 3 and 5 print hihello if dividible by 3 print hi and if divisible by 5 print hello
+import java.util.*;
+public class Main
+{
+    public static  void main (String[]args){
+        Scanner sc = new Scanner(System.in);
+        int a= sc.nextInt();
+        if (a%3==0&& a%5==0){
+            System.out.print("hihello");
+        }
+        else if (a%3==0){
+         System.out.print("hi");
+         }
+         else if(a%5==0){
+             System.out.print("hello");
+         }
+        
+        
+    }
+}    
+
+9.century year and leap year
+import java.util.*;
+public class Main
+{
+    public static  void main (String[]args){
+        Scanner sc = new Scanner(System.in);
+        int a= sc.nextInt();
+        if (a%400==0 ){
+            System.out.print("is a century year");
+        }
+        else{
+            System.out.print("is a not a century year");
+        }   
+        
+         
+        
+    }
+}    
+
+
+
