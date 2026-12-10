@@ -91,3 +91,267 @@ class Main {
         }
     }
 }
+5.patters
+import java.util.*;
+
+class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int c,r;
+		for (r=0; r<n; r++,System.out.println())
+		{
+			for (c=0; c<r; c++)
+				System.out.print(" ");
+			for (c=0;c<n; c++)
+				System.out.print("*");
+		}
+	}
+}
+5
+import java.util.*;
+
+class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int c,r;
+		for (r=0; r<n; r++,System.out.println())
+		{
+			for (c=0; c<n-r; c++)
+				System.out.print(" ");
+			for (c=0;c<n; c++)
+				System.out.print("*");
+		}
+	}
+}
+6
+import java.util.*;
+
+class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int c,r;
+		for (r=0; r<n; r++,System.out.println())
+		{
+			for (c=0; c<n-r; c++)
+				System.out.print("*");
+			for (c=0;c<r; c++)
+				System.out.print(" ");
+			for (c=0;c<n-r; c++)
+				System.out.print("*");
+		}
+	}
+7
+import java.util.*;
+
+class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int c,r;
+		for (r=0; r<n; r++,System.out.println())
+		{
+			for (c=0; c<=r; c++)
+				System.out.print("*");
+			for (c=0;c<n-r; c++)
+				System.out.print(" ");
+			for (c=0;c<=r; c++)
+				System.out.print("*");
+		}
+	}
+}
+8
+import java.util.*;
+
+class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int c,r;
+		for (r=0; r<n-1; r++,System.out.println())
+		{
+			for (c=0; c<=r; c++)
+				System.out.print("*");
+		}
+		for (r=0; r<n; r++,System.out.println())
+		{
+			for (c=0; c<n-r; c++)
+				System.out.print("*");
+		}
+	}
+}
+8.
+import java.util.*;
+
+class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int c,r;
+		for (r=0; r<=n-1; r++,System.out.println())
+		{
+			for (c=0; c<=r; c++)
+				System.out.print("*");
+			for (c=0; c<=n-r-3; c++)
+				System.out.print(" ");
+			for (c=0; c<=n-r-3; c++)
+				System.out.print(" ");
+			for (c=0; c<=r; c++)
+				System.out.print("*");
+		}
+9.butterfly
+import java.util.*;
+
+class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		int n = sc.nextInt();
+		int c,r;
+		for (r=0; r<=n-1; r++,System.out.println())
+		{
+			for (c=0; c<=r; c++)
+				System.out.print("*");
+			for (c=0; c<=n-r; c++)
+				System.out.print(" ");
+			for (c=0; c<=n-r; c++)
+				System.out.print(" ");
+			for (c=0; c<=r; c++)
+				System.out.print("*");
+		}
+		for (r=0; r<=n-1; r++,System.out.println())
+		{
+			for (c=0; c<=n-r; c++)
+				System.out.print("*");
+			for (c=0; c<=r; c++)
+				System.out.print(" ");
+			for (c=0; c<=r; c++)
+				System.out.print(" ");
+			for (c=0; c<=n-r; c++)
+				System.out.print("*");
+		}
+	}
+
+
+}
+10.number pattern 
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+      Scanner obj=new Scanner(System.in);
+      int n=obj.nextInt();
+      int col,row;
+      for(row=0;row<n;row++,System.out.println())
+      {
+          for(col=0;col<n;col++)
+          System.out.print(row+1);
+          
+      }
+}
+}
+11.import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+      Scanner obj=new Scanner(System.in);
+      int n=obj.nextInt();
+      int col,row;
+      for(row=0;row<n-1;row++,System.out.println())
+      {
+          for(col=0;col<=row;col++)
+          System.out.print(row+1);
+          
+      }
+}
+}
+12.
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+      Scanner obj=new Scanner(System.in);
+      int n=obj.nextInt();
+      int col,row;
+      for(row=0;row<n-1;row++,System.out.println())
+      {
+          for(col=0;col<=n-row;col++)
+          System.out.print(row+1);
+          
+      }
+}
+}
+13.
+import java.util.*;
+class Main 
+{
+    public static void main (String[] args) {
+      Scanner obj=new Scanner(System.in);
+      int n=obj.nextInt();
+      int col,row;
+      int c = 0;
+      for(row=0;row<n;row++,System.out.println())
+      {
+          for(col=0;col<=row;col++)
+          {
+          c++;
+          System.out.print(c);
+      }
+          
+      }
+}
+}
+14
+import java.util.*;
+class Main
+{
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		int n=obj.nextInt();
+		int col,row;
+		for(row=0; row<n; row++,System.out.println())
+		{
+		    int c = 0;
+			for(col=0; col<=row; col++)
+			{
+		
+				System.out.print(c+1);
+				c++;
+			}
+
+		}
+	}
+}
+15.
+import java.util.*;
+class Main
+{
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		int n=obj.nextInt();
+		int col,row;
+		for(row=0; row<n-1; row++,System.out.println())
+		{
+			for (col=0; col<=row; col++)
+				System.out.print(row+1);
+		}
+		for(row=0; row<n-1; row++,System.out.println())
+		{
+			for (col=0; col<=n-row; col++)
+				System.out.print(row+1);
+		}
+
+	}
+
+}
+1
+22
+333
+4444
+55555
+4444
+333
+22
+1
+16
