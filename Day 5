@@ -123,3 +123,126 @@ Advantages of Array
 4. Reduces the number of variables.  
 Syntax: 
 datatype arrayname[]=new datatype[];
+4....
+import java.util.*;
+class Main
+{
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		int n=obj.nextInt();
+	    int arr[]=new int[n];
+	    for(int i=0;i<n;i++)
+	      arr[i]=obj.nextInt();
+	    for(int i=0;i<n;i++)
+	    System.out.print(arr[i]+"");
+	}
+}
+5.sum
+mport java.util.*;
+class Main
+{
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		int n=obj.nextInt();
+		int arr[]=new int[n];
+		int c= 0;
+		for(int i=0; i<n; i++) {
+			arr[i]=obj.nextInt();
+			c=c+arr[i];
+		}
+		System.out.print(c);
+	}
+}
+output
+3
+10 20 30
+60
+6.
+import java.util.*;
+class Main
+{
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		int n=obj.nextInt();
+		int arr[]=new int[n];
+		int c=0,e= 0;
+		for(int i=0; i<n; i++) {
+			arr[i]=obj.nextInt();
+		
+		if(arr[i]%2==0) {
+			c++;
+		}
+		else {
+			e++;
+		}
+}
+		System.out.println(c);
+		System.out.print(e);
+	}
+}
+output
+4
+20 10 30 30
+4
+0
+5 
+public static void main (String[] args) {
+	Scanner obj=new Scanner(System.in);
+	int n=obj.nextInt();
+	int arr[]=new int[n];
+	for(int i=0; i<n; i++) {
+		arr[i]=obj.nextInt();
+	}
+	for(int i=0; i<=n; i--) {
+		System.out.println(arr[i]+" ");
+	}
+}
+6.
+import java.util.*;
+public class Main{
+public static void main (String[] args) {
+	Scanner obj=new Scanner(System.in);
+	int n=obj.nextInt();
+	int arr[]=new int[n];
+	int c= 0;
+	int s= 0;
+	for(int i=0; i<n; i++) {
+		arr[i]=obj.nextInt();
+	}
+	for(int i=0; i<n; i++)
+	{
+		if(arr[i]%2==0 && arr[i]%3==0) {
+			c++;
+			s=s+arr[i];
+		}
+	}
+	float avg=(float)s/c;
+	System.out.println(avg);
+}
+}
+7.
+import java.util.*;
+class Main
+{
+	public static void main (String[] args) {
+		Scanner obj=new Scanner(System.in);
+		int n=obj.nextInt();
+		int arr[]=new int[n];
+		for(int i=0; i<n; i++) {
+			arr[i]=obj.nextInt();
+			int a=0;
+			int e=n-1;
+			while(a<e)
+			{
+				int temp=arr[a];
+				arr[a]=arr[e];
+				arr[e]=temp;
+				a++;
+				e--;
+			}
+			for(int i=0; i<n; i++){
+			System.out.println(arr[i]+" ");
+			}
+		}
+	}
+}
