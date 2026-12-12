@@ -17,7 +17,7 @@ public class Main
 	System.out.println("Missing Element: " + (total - sum));
 }
 }
-OUTPUT
+OUTPUT 
 5
 1
 2
