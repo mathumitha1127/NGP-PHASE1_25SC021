@@ -109,7 +109,71 @@ class Main {
 		System.out.print(y);
 
 	}
-}
 mathumitha
 ahtimuhtam 
 
+8.import java.util.*;
+
+class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s = sc.nextLine();
+
+		int arr[] = new int[256];
+
+		for(char ch : s.toCharArray()) {
+			arr[ch]++;
+		}
+
+		for(int i = 0; i < 256; i++) {
+			if(arr[i] == 1) {
+				System.out.print((char)i);
+			}
+		}
+	}
+}
+}
+Heloo
+Hel
+9.import java.util.*;
+
+class Main {
+	public static void main(String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String s = sc.nextLine();
+
+		int arr[] = new int[256];
+
+		for(char ch : s.toCharArray()) {
+			arr[ch]++;
+		}
+
+		for(int i = 0; i < 256; i++) {
+			if(arr[i] >1) {
+				System.out.print((char)(i)+" "+arr[i]+" ");
+			}
+		}
+	}
+}
+aaaaaaaaaaaaaaaaaaaaaaavvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuuui
+a 23 u 48 v 34 
+10.
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc=new Scanner(System.in);
+        String x=sc.nextLine();
+        String y="";
+        for(char ch:x.toCharArray()){//ch=a
+               y=ch+y;
+        }if(x.equals(y)){
+            System.out.print("PAlindrome");
+        }else{
+            System.out.print("not palindrome");
+        }
+        }
+       
+    }
+OUTPUT
+amma
+PAlindrome
