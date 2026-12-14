@@ -1,1 +1,115 @@
+1. GET STRING INPUT FROM USER AND DISPLAY IT
+  import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner x = new Scanner(System.in);
+String s = x.nextLine();
+System.out.println(s);
+}
+}
+2. FIND THE LENGTH OF STRING WITHOUT USING INBUILT FUNCTION
+  import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner x = new Scanner(System.in);
+String s = x.nextLine();
+int c = 0;
+for(char ch:s.toCharArray())
+c++;
+System.out.println(c);
+}
+}
+3. COUNT THE NUMBER OF WORDS IN INPUT STRING USING FOR LOOP
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner x = new Scanner(System.in);
+String s = x.nextLine();
+int c = 0;
+for(char ch:s.toCharArray())
+{
+   if(ch == ' ')
+   c++;
+}
+System.out.print(c+1);
+}
+}
+4. COUNT THE NUMBER OF VOWELS IN A STRING
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner x = new Scanner(System.in);
+String s = x.nextLine();
+s = s.toLowerCase();
+int c = 0;
+for(char ch:s.toCharArray())
+{
+   if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u')
+   c++;
+}
+System.out.println(c);
+}
+}
+5. CONVERT THE UPPERCASE LETTERS OF A STRING TO LOWERCASE
+import java.util.*;
+public class Main
+{
+public static void main(String[] args) {
+Scanner x = new Scanner(System.in);
+String s = x.nextLine();
+String s1 = "";
+for(char ch:s.toCharArray())
+{
+   if((int)ch >= 65 && (int)ch <= 90)
+   {
+       ch = (char)(ch+32);
+       s1 = s1+ch;
+   }
+   else
+   s1 = s1+ch;
+}
+System.out.println(s1);
+}
+}
+6
+import java.util.*;
+class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine();
+		for(char ch:s.toCharArray())
+		{
+			if (ch>'A'&&ch<='Z')
+			System.out.print((char)(ch+32));
+			else if(ch>='a'&&ch<='z')
+				System.out.print((char)(ch-32));
+				                 else
+					                 System.out.print(ch);
+	   }
+	}
+}
+appl LE
+APPle
+7.reverse
+import java.util.*;
+class Main {
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		String s=sc.nextLine();
+		String y=" ";
+		         for(char ch:s.toCharArray())
+		{
+			y=ch+y;
+
+		}
+		System.out.print(y);
+
+	}
+}
+mathumitha
+ahtimuhtam 
 
