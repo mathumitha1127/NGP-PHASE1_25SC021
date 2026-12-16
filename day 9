@@ -1,0 +1,215 @@
+1. DEFAULT CONSTRUCTOR
+import java.util.*;
+class Main
+{
+    Main()
+    {
+        System.out.println("Constructor works");
+    }
+    public static void main (String[] args) {
+        Main ob = new Main();
+        System.out.println("Main method");
+    }
+}
+2. ANOTHER EXAMPLE FOR DEFAULT CONSTRUCTOR
+import java.util.*;
+class Main
+{
+    int r;
+    String n;
+    Main()
+    {
+        System.out.println(r+" "+n);
+    }
+    public static void main (String[] args) {
+        Main ob = new Main();
+        System.out.println("Main method");
+    }
+}
+3. PARAMETERIZED CONSTRUCTOR
+import java.util.*;
+class Main
+{
+    int r;
+    String n;
+    Main(int r, String n)
+    {
+        this.r = r;
+        this.n = n;
+        System.out.println(r+" "+n);
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int a = x.nextInt();
+        String b = x.nextLine();
+        Main ob = new Main(a,b);
+    }
+}
+4. COPY CONSTRUCTOR
+import java.util.*;
+class Main
+{
+    int r;
+    String n;
+    Main(int r, String n)
+    {
+        this.r = r;
+        this.n = n;
+    }
+    Main(Main ob1)
+    {
+        ob1.r = 28;
+        ob1.n = "sri";
+    }
+    void display()
+    {
+        System.out.println(r+" "+n);
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int a = x.nextInt();
+        String b = x.nextLine();
+        Main ob = new Main(a,b);
+        Main ob1 = new Main(ob);
+        ob.display();
+    }
+}
+5. Calculate Area of Rectangle
+Question: Initialize length and breadth using a constructor and calculate the area.
+import java.util.*;
+class Main
+{
+    int l;
+    int b;
+    Main(int l, int b)
+    {
+        this.l = l;
+        this.b = b;
+    }
+    void area()
+    {
+        int a = l*b;
+        System.out.println(a);
+    }
+    public static void main(String args[])
+    {
+        Scanner x = new Scanner(System.in);
+        int l = x.nextInt();
+        int b = x.nextInt();
+        Main ob = new Main(l,b);
+        ob.area();
+    }
+}
+6. SIMPLE INTEREST CALCULATION USING CONSTRUCTOR
+import java.util.*;
+class Main
+{
+    int p;
+    int t;
+    int r;
+    int si;
+    Main(int p, int t, int r)
+    {
+        this.p = p;
+        this.t = t;
+        this.r = r;
+    }
+    void interest()
+    {
+        si = (p*t*r)/100;
+        System.out.println(si);
+    }
+    public static void main(String args[])
+    {
+        Scanner x = new Scanner(System.in);
+        int p = x.nextInt();
+        int t = x.nextInt();
+        int r = x.nextInt();
+        Main ob = new Main(p,t,r);
+        ob.interest();
+    }
+}
+7. Find Square and Cube
+Question: Initialize a number using a constructor and find its square and cube.
+import java.util.*;
+class Main
+{
+    int n;
+    int s;
+    int c;
+    Main(int n)
+    {
+        this.n = n;
+    }
+    void square()
+    {
+        s = n*n;
+        System.out.println("SQUARE OF THE NUMBER IS "+s);
+    }
+    void cube()
+    {
+        c = n*n*n;
+        System.out.println("CUBE OF THE NUMBER IS "+c);
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        Main obj =  new Main(n);
+        obj.square();
+        obj.cube();
+    }
+}
+8. PERFECT SQUARE USING FUNCTIONS(METHOD TYPE 1)
+import java.util.*;
+class Main
+{
+    void ps()
+    {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        int c = 0;
+        for(int i = 0; i<n/2; i++)
+        {
+            if(i*i == n)
+            {
+                c = 1;
+                System.out.print("Perfect square");
+                break;
+            }
+        }
+        if(c == 0)
+        System.out.print("Not a perfect square");
+    }
+    public static void main(String args[])
+    {
+        Main ob = new Main();
+        ob.ps();
+    }
+}
+9. PERFECT CUBE USING FUNCTIONS(METHOD TYPE 2)
+import java.util.*;
+class Main
+{
+    void cs(int n)
+    {
+        int c = 0;
+        for(int i = 0; i<n/2; i++)
+        {
+            if(i*i*i == n)
+            {
+                c = 1;
+                System.out.print("Perfect cube");
+                break;
+            }
+        }
+        if(c == 0)
+        System.out.print("Not a perfect cube");
+    }
+    public static void main(String args[])
+    {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        Main ob = new Main();
+        ob.cs(n);
+    }
+}
