@@ -1,0 +1,153 @@
+CONSTRUCTOR
+import java.util.*;
+public class Main
+{
+    
+        Main(){
+        System.out.print("mathu");
+    }
+	public static void main(String[] args) {
+	    Main obj=new Main();
+		System.out.println("hi ");
+	}
+}
+oUTPUT
+mathuhi 
+import java.util.*;
+public class Main
+{
+        int no;
+        String name;
+        Main(){
+        System.out.print(no+" "+name);
+    }
+	public static void main(String[] args) {
+	    Main obj=new Main();
+	    
+	}
+}
+0 null
+import java.util.*;
+public class Main
+{
+        int no;
+        String name;
+        Main(int no,String n){
+        this.no=no;
+        this.name=n;
+        System.out.print(no+" "+name);
+    }
+	public static void main(String[] args) {
+	    Scanner obj=new Scanner(System.in);
+	     int no=obj.nextInt();
+	    String n=obj.nextLine();
+	    Main obj1=new Main(no,n);
+	    
+	    
+	}
+}
+mathu 21 mathu
+21  mathu
+
+import java.util.*;
+public class Main {
+    int no;
+    String name;
+    Main(int no, String n) {
+        this.no = no;
+        this.name = n;
+    }
+    Main(Main obj1) {
+        this.no = obj1.no;
+        this.name = obj1.name;
+    }
+
+    void display() {
+        System.out.println(no + " " + name);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int no = sc.nextInt();
+        sc.nextLine();
+        String n = sc.nextLine();
+
+        Main obj1 = new Main(no, n);
+
+        Main obj2 = new Main(obj1);
+
+        obj1.display();
+        obj2.display();
+    }
+}
+76
+mathu
+76 mathu
+76 mathu
+import java.util.*;
+
+public class Main {
+    int l, b, a;
+    Main(int l, int b) {
+        this.l = l;
+        this.b = b;
+    }
+    Main(Main obj1) {
+        this.l = obj1.l;
+        this.b = obj1.b;
+    }
+    void display() {
+        a = l * b;
+        System.out.println("Area = " + a);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int l = sc.nextInt();
+        int b = sc.nextInt();
+
+        Main obj1 = new Main(l, b);
+        Main obj2 = new Main(obj1);
+        obj1.display();
+    }
+}
+67 78
+Area = 5226
+import java.util.*;
+
+public class Main {
+    int p,n,r,s;
+    Main(int l, int n,int r) {
+        this.p = p;
+        this.n= n;
+        this.r= r;
+    }
+    Main(Main obj1) {
+         this.p = obj1.p;
+        this.n= obj1.n;
+        this.r = obj1.r;
+        
+    }
+    void display() {
+        s=p*n*r/100;
+        System.out.println("simple intrest = " + s);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        int p= sc.nextInt();
+        int n= sc.nextInt();
+        int r= sc.nextInt();
+
+        Main obj1 = new Main(p,n,r);
+        Main obj2 = new Main(obj1);
+        obj1.display();
+    }
+}
+67
+67
+67
+simple intrest = 3007
