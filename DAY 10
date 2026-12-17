@@ -23,3 +23,338 @@ class Main {
 OUTPUT
 silver
 Gold
+1.SINGLE INHERITANCE
+import java.util.*;
+class GF{
+    void gen1(){
+        System.out.println("silver");
+    }
+}
+class Father extends GF{
+    void gen2(){
+        System.out.println("gold");
+    }
+}class Main{
+public static void main(String[] args) {
+Father f= new Father();
+GF g= new GF();
+f.gen1();
+f.gen2();
+g.gen1();
+}
+}
+OUTPUT:
+silver  //FATHER
+gold    //FATHER
+silver   //GRAND FATHER
+
+
+2.MULTILEVEL INHERITANCE
+import java.util.*;
+class GF{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Father extends GF{
+    void gen2(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen3(){
+        System.out.println("Diamond");
+    }
+}
+class Main{
+public static void main(String[] args) {
+Son s= new Son();
+Father f = new Father();
+GF g= new GF();
+System.out.println("SON PROPERTY");
+s.gen3();
+s.gen2();
+s.gen1();
+System.out.println("FATHER PROPERTY");
+f.gen1();
+f.gen2();
+System.out.println("GRAND FATHER PROPERTY");
+g.gen1();
+}
+}
+
+OUTPUT:
+SON PROPERTY
+Diamond
+Gold
+Silver
+
+FATHER PROPERTY
+Silver
+Gold
+
+GRAND FATHER PROPERTY
+Silver
+
+3.HIERARCHICAL INHERITANCE
+import java.util.*;
+class Father{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Daughter extends Father{
+    void gen11(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen12(){
+        System.out.println("Diamond");
+    }
+}
+class Main{
+public static void main(String[] args) {
+Son s= new Son();
+Father f = new Father();
+Daughter d= new Daughter();
+System.out.println("Father Property");
+f.gen1();
+System.out.println("Son Property");
+s.gen1();
+s.gen12();
+System.out.println("Daughter Property");
+d.gen1();
+d.gen11();
+}
+}
+
+OUTPUT:
+Father Property
+Silver
+
+Son Property
+Silver
+Diamond
+
+Daughter Property
+Silver
+Gold
+
+4.HYBRID INHERITANCE
+import java.util.*;
+class GrandFather{
+    void gen0(){
+        System.out.println("Brass");
+    }
+}
+class Father extends GrandFather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Daughter extends Father{
+    void gen11(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen12(){
+        System.out.println("Diamond");
+    }
+}
+class Main{
+public static void main(String[] args) {
+Son s= new Son();
+Father f = new Father();
+GrandFather gf = new GrandFather();
+Daughter d= new Daughter();
+System.out.println("GrandFather Property");
+gf.gen0();
+System.out.println("Father Property");
+f.gen1();
+f.gen0();
+System.out.println("Son Property");
+s.gen0();
+s.gen1();
+s.gen12();
+System.out.println("Daughter Property");
+d.gen0();
+d.gen1();
+d.gen11();
+}
+}
+
+OUTPUT:
+GrandFather Property
+Brass
+
+Father Property
+Silver
+Brass
+
+Son Property
+Brass
+Silver
+Diamond
+
+Daughter Property
+Brass
+Silver
+Gold
+                                                ERRORSSSS IN FINAL
+5. FINAL CLASS
+import java.util.*;
+final class GrandFather{
+    void gen0(){
+        System.out.println("Brass");
+    }
+}
+class Father extends GrandFather{
+    void gen1(){
+        System.out.println("Silver");
+    }
+}
+class Daughter extends Father{
+    void gen11(){
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen12(){
+        System.out.println("Diamond");
+    }
+}
+class Main{
+public static void main(String[] args) {
+Son s= new Son();
+Father f = new Father();
+GrandFather gf = new GrandFather();
+Daughter d= new Daughter();
+System.out.println("GrandFather Property");
+gf.gen0();
+System.out.println("Father Property");
+f.gen1();
+f.gen0();
+System.out.println("Son Property");
+s.gen0();
+s.gen1();
+s.gen12();
+System.out.println("Daughter Property");
+d.gen0();
+d.gen1();
+d.gen11();
+}
+}
+output:
+Main.java:7: error: cannot inherit from final GrandFather
+class Father extends GrandFather{
+                     ^
+1 error
+
+6.FINAL METHOD
+import java.util.*;
+class GF{
+    final void gen2(){
+        System.out.println("silver");
+    }
+}
+class Father extends GF{
+    void gen2(){
+        System.out.println("gold");
+    }
+}class Main{
+public static void main(String[] args) {
+Father f= new Father();
+GF g= new GF();
+f.gen2();
+f.gen2();
+g.gen2();
+}
+}
+output:
+Main.java:8: error: gen2() in Father cannot override gen2() in GF
+    void gen2(){
+         ^
+  overridden method is final
+1 error
+
+7.FINAL VARIABLE
+import java.util.*;
+class GF{
+    final void gen2(){
+        System.out.println("silver");
+    }
+}
+class Father extends GF{
+    void gen2(){
+        final int a=0;
+    }
+}class Main{
+public static void main(String[] args) {
+Father f= new Father();
+GF g= new GF();
+f.gen2();
+f.gen2();
+g.gen2();
+}
+}
+output:
+Main.java:8: error: gen2() in Father cannot override gen2() in GF
+    void gen2(){
+         ^
+  overridden method is final
+1 error
+
+8.ENCAPSULATION [BANK ACCOUNT]
+
+import java.util.*;
+
+class BankAccount{
+    private String accountHolder;
+    private double balance;
+    BankAccount(String name,double balance){
+        this.accountHolder=name;
+        if(balance>=0)
+            this.balance=balance;
+    }
+    public String getAccountHolder(){
+        return accountHolder;
+    }
+    public double getBalance(){
+        return balance;
+    }
+    public void deposit(double amount){
+        if(amount>0){
+            balance=balance+amount;
+            System.out.println("Amount deposited");
+        }
+        else
+            System.out.println("Invalid deposit amount");
+    }
+    public void withdraw(double amount){
+        if(amount>0 && amount<=balance){
+            balance =balance-amount;
+            System.out.println("Withdraw Successful");
+        }
+        else    System.out.println("insufficient balance or invalid amount ");
+    }
+}
+public class Main
+{
+public static void main(String[] args) {
+BankAccount b = new BankAccount("sada",2000);
+System.out.println("name: "+b.getAccountHolder());
+b.deposit(2500);
+System.out.println("Balance after deposit "+b.getBalance());
+b.withdraw(1999);
+System.out.println("Balance after withdraw "+b.getBalance());
+}
+}
+
+OUTPUT:
+name: sada
+Amount deposited
+Balance after deposit 4500.0
+Withdraw Successful
+Balance after withdraw 2501.0
