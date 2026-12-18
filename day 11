@@ -370,3 +370,70 @@ Shape Area Calculation System
 Area of Circle: 14095.46
 Area of Rectangle: 6942.0
 Area of Triangle: 351.0
+
+     An online shopping application supports different payment methods such as Google Pay and Credit Card.
+The application wants to implement a common interface called Payment to process different payment methods.
+
+Requirements:
+1. Create an interface Payment.
+2. Declare an abstract method pay(double amount).
+3. Create two classes GooglePay and CreditCard that implement the interface.
+4. Override the pay() method in both classes.
+5. Get the payment amount and payment choice from the user.
+6. Display the payment details.
+import java.util.*;
+interface Payment
+{
+    void pay(double amount);
+}
+class GooglePay implements Payment
+{
+    public void pay(double amount)
+    {
+        System.out.println("Payment Method: Google Pay");
+        System.out.println("Amount Paid: " + amount);
+    }
+}
+class CreditCard implements Payment
+{
+    public void pay(double amount)
+    {
+        System.out.println("Payment Method: Credit Card");
+        System.out.println("Amount Paid: " + amount);
+    }
+}
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("1. Google Pay");
+        System.out.println("2. Credit Card");
+        System.out.print("Enter your choice: ");
+        int choice = sc.nextInt();
+        System.out.print("Enter payment amount: ");
+        double amount = sc.nextDouble();
+        Payment p;
+        if(choice == 1)
+        {
+            p = new GooglePay();
+            p.pay(amount);
+        }
+        else if(choice == 2)
+        {
+            p = new CreditCard();
+            p.pay(amount);
+        }
+        else
+        {
+            System.out.println("Invalid Choice");
+        }
+    }
+}
+
+1. Google Pay
+2. Credit Card
+Enter your choice: 2
+Enter payment amount: 45
+Payment Method: Credit Card
+Amount Paid: 45.0
