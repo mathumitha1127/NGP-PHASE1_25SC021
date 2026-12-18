@@ -246,7 +246,127 @@ Develop a Java program by fulfilling the following requirements:
 4. Use parameterized constructors in the child classes to initialize the dimensions of each shape.
 
 5. Get the required dimensions (radius, length, breadth, base, and height) from the user using the Scanner class.
-
 6. Create objects for all three child classes and pass the user-entered values through their constructors.
 
 7. Invoke the overridden calculateArea() method using the respective objects to calculate and display the area of each shape.
+
+import java.util.*;
+
+class Shape
+{
+    Shape()
+    {
+        System.out.println("Shape Area Calculation System");
+    }
+
+    void calculateArea()
+    {
+        System.out.println("Calculating Area");
+    }
+}
+
+class Circle extends Shape
+{
+    double radius;
+
+    Circle(double r)
+    {
+        radius = r;
+    }
+
+    void calculateArea()
+    {
+        double area = 3.14 * radius * radius;
+        System.out.println("Area of Circle: " + area);
+    }
+}
+
+class Rectangle extends Shape
+{
+    double length, breadth;
+
+    Rectangle(double l, double b)
+    {
+        length = l;
+        breadth = b;
+    }
+
+    void calculateArea()
+    {
+        double area = length * breadth;
+        System.out.println("Area of Rectangle: " + area);
+    }
+}
+
+class Triangle extends Shape
+{
+    double base, height;
+
+    Triangle(double b, double h)
+    {
+        base = b;
+        height = h;
+    }
+
+    void calculateArea()
+    {
+        double area = 0.5 * base * height;
+        System.out.println("Area of Triangle: " + area);
+    }
+}
+
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter Circle Radius:");
+        double r = sc.nextDouble();
+
+        System.out.println("Enter Rectangle Length:");
+        double l = sc.nextDouble();
+
+        System.out.println("Enter Rectangle Breadth:");
+        double b = sc.nextDouble();
+
+        System.out.println("Enter Triangle Base:");
+        double base = sc.nextDouble();
+
+        System.out.println("Enter Triangle Height:");
+        double h = sc.nextDouble();
+
+        Circle c = new Circle(r);
+        Rectangle rect = new Rectangle(l, b);
+        Triangle t = new Triangle(base, h);
+
+        Shape s;
+
+        s = c;
+        s.calculateArea();
+
+        s = rect;
+        s.calculateArea();
+
+        s = t;
+        s.calculateArea();
+
+        sc.close();
+    }
+}
+Enter Circle Radius:
+67
+Enter Rectangle Length:
+89
+Enter Rectangle Breadth:
+78
+Enter Triangle Base:
+78
+Enter Triangle Height:
+9
+Shape Area Calculation System
+Shape Area Calculation System
+Shape Area Calculation System
+Area of Circle: 14095.46
+Area of Rectangle: 6942.0
+Area of Triangle: 351.0
