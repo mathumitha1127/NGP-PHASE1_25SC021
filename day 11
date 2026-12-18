@@ -93,3 +93,70 @@ calculateTotal(int m1, int m2, int m3, int m4)	Calculate total of 4 subjects
 5. Get the number of subjects from the user.
 6. Based on the number of subjects, call the appropriate overloaded method.
 7. Display the student details and total marks.
+t calculateTotal(int m1, int m2, int m3)
+    {
+        return m1 + m2 + m3;
+    }
+
+    int calculateTotal(int m1, int m2, int m3, int m4)
+    {
+        return m1 + m2 + m3 + m4;
+    }
+}
+
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter Student Name:");
+        String name = sc.nextLine();
+
+        System.out.println("Enter Register Number:");
+        int regno = sc.nextInt();
+
+        Student s = new Student(name, regno);
+
+        System.out.println("Enter Number of Subjects:");
+        int n = sc.nextInt();
+
+        int total = 0;
+
+        if(n == 2)
+        {
+            System.out.println("Enter 2 subject marks:");
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+
+            total = s.calculateTotal(m1, m2);
+        }
+        else if(n == 3)
+        {
+            System.out.println("Enter 3 subject marks:");
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            int m3 = sc.nextInt();
+
+            total = s.calculateTotal(m1, m2, m3);
+        }
+        else if(n == 4)
+        {
+            System.out.println("Enter 4 subject marks:");
+            int m1 = sc.nextInt();
+            int m2 = sc.nextInt();
+            int m3 = sc.nextInt();
+            int m4 = sc.nextInt();
+
+            total = s.calculateTotal(m1, m2, m3, m4);
+        }
+        else
+        {
+            System.out.println("Invalid Number of Subjects");
+            return;
+        }
+
+        System.out.println("Student Name: " + s.studentName);
+        System.out.println("Register Number: " + s.registerNumber);
+        System.out.println("Total Marks: " + total);
+    }
