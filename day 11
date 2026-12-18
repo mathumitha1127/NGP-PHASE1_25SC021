@@ -1,0 +1,73 @@
+1. METHOD OVERLOADING TYPE 1
+//method overloading based on number of parameters
+import java.util.*;
+class Main
+{
+    void add(int a, int b)
+    {
+        System.out.println(a+b);
+    }
+    void add(int a, int b, int c)
+    {
+        System.out.println(a+b+c);
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int a = x.nextInt();
+        int b = x.nextInt();
+        int c = x.nextInt();
+        Main ob = new Main();
+        ob.add(a,b);
+        ob.add(a,b,c);
+    }
+}
+2. METHOD OVERLOADING TYPE 2
+//method overloading based on the parameters with different data types
+import java.util.*;
+class Main
+{
+    void display(int a, float b)
+    {
+        System.out.println("Integer: "+a);
+        System.out.println("Float: "+b);
+    }
+    void display(double a, char b)
+    {
+        System.out.println("Double: "+a);
+        System.out.println("Character: "+b);
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int a = x.nextInt();
+        double b = x.nextDouble();
+        float c = x.nextFloat();
+        char d = x.next().charAt(0);
+        Main ob = new Main();
+        ob.display(a,c);
+        ob.display(b,d);
+    }
+}
+3. METHOD OVERLOADING TYPE 3
+//method overloading based on the different order of parameters
+import java.util.*;
+class Main
+{
+    void display(int a, float b)
+    {
+        System.out.println("Integer: "+a);
+        System.out.println("Float: "+b);
+    }
+    void display(float a, int b)
+    {
+        System.out.println("Float: "+a);
+        System.out.println("Integer: "+b);
+    }
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int a = x.nextInt();
+        float c = x.nextFloat();
+        Main ob = new Main();
+        ob.display(a,c);
+        ob.display(c,a);
+    }
+}
