@@ -470,5 +470,143 @@ class Main
         
     }
 }
+A college wants to develop a simple Student Marks Management System using Java ArrayList.
+The application should collect marks from students and calculate their total and average marks.
+Problem Statement
+Create a Java program using a class called Student.
+Sample Input
+Enter 5 subject marks:
 
+80
+90
+75
+60
+85
+
+
+Expected Output
+Student Marks:
+
+80
+90
+75
+60
+85
+
+Total Marks: 390
+Average Marks: 78.0
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		ArrayList <Integer>obj = new ArrayList();
+		Scanner sc = new Scanner(System.in);
+        int total=0;
+       int  n=sc.nextInt();
+        System.out.println("Enter" +n+" sub marks:");
+        for(int i=0;i<n;i++){
+         obj.add(sc.nextInt());
+        }
+        for(int marks:obj){
+            System.out.print(marks+" ");
+            total+=marks;
+        }
+        System.out.println();
+        double avg=(double)(total/n);
+        System.out.print(avg);
+	}
+
+}  5
+Enter5 sub marks:
+6 57 56 100 100
+6 57 56 100 100 
+63.0
+Scenario: Supermarket Billing System
+A supermarket wants to develop a Java application to calculate customers' shopping bills. The application should collect the prices of 5 products and calculate the total amount, discount and final bill.
+Problem Statement
+Create a Java program using a class called Shopping.
+6. Calculate the discount based on the following conditions:
+Total purchase amount	Discount
+Below ₹1,000	        No discount
+₹1,000 – ₹2,999	          10%
+₹3,000 – ₹4,999	          15%
+₹5,000 and above	  20%
+Sample Input
+Enter 5 product prices:
+
+500
+1200
+800
+1500
+1000
+
+
+Expected Output
+Product Prices:
+
+500
+1200
+800
+1500
+1000
+
+Total Amount: Rs. 5000
+
+Discount: 20%
+
+Discount Amount: Rs. 1000
+
+Final Bill Amount: Rs. 4000
+import java.util.*;
+class Main
+{
+	public static void main(String[] args) {
+		ArrayList <Integer>obj = new ArrayList();
+		Scanner sc = new Scanner(System.in);
+        int total=0;
+       int  n=sc.nextInt();
+        System.out.println("Enter" +n+" prices:");
+        for(int i=0;i<n;i++){
+         obj.add(sc.nextInt());
+        }
+        for(int prices:obj){
+            System.out.print(prices+" ");
+            total+=prices;
+            
+        }
+        int discount=0;
+        if (total<1000){
+             discount =0;
+        }
+        else if (total >= 1000 && total < 3000){
+            discount =10;
+        }
+        else if ( total >= 3000 && total < 5000){
+            discount =15;
+        }
+        else{
+             discount=20;
+        }     
+        int discountAmount = total * discount / 100;
+        int finalBill = total - discountAmount;
+
+        System.out.println("Total Amount: Rs. " + total);
+        System.out.println("Discount: " + discount + "%");
+        System.out.println("Discount Amount: Rs. " + discountAmount);
+        System.out.println("Final Bill Amount: Rs. " + finalBill);
+         
+	}
+
+}
+56 
+Enter5 prices:
+7
+9
+90
+1000
+56
+7 9 90 1000 56 Total Amount: Rs. 1162
+Discount: 10%
+Discount Amount: Rs. 116
+Final Bill Amount: Rs. 1046
 
