@@ -72,3 +72,42 @@ class Main
         return n + res;
     }
 }                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+4. PREDICT THE OUTPUT
+class Main
+{
+    static void fun(int n)
+    {
+        if(n == 0)
+        return;
+        fun(n-1);
+        fun(n-1);
+        System.out.print("*");
+    }
+    public static void main (String[] args) {
+        fun(3);
+    }
+}
+
+Output
+*******
+5. FIND THE PRODUCT OF EACH DIGIT USING RECURSION
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int ans = product(n);
+        System.out.print("Product of each digit = " + ans);
+    }
+
+    static int product(int n)
+    {
+        if(n == 0)
+            return 1;
+           return (n % 10) * product(n / 10);
+    }
+}
+321
+6
