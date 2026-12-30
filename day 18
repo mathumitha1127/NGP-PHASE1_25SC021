@@ -1,0 +1,154 @@
+
+
+import java.util.*;
+class Stack
+{
+    int n;
+    int arr[];
+    int top;
+    Stack(int size)
+    {
+        this.n = size;
+        arr = new int[size];
+        this.top = -1;
+    }
+    void push(int d)
+    {
+        if(top == n-1)
+        {
+            System.out.println("OVERFLOW");
+            return;
+        }
+        arr[++top] = d;
+        System.out.println(arr[top]+" ");
+    }
+    void pop()
+    {
+        if(top == -1)
+        {
+            System.out.println("UNDERFLOW");
+            return;
+        }
+        System.out.println(arr[top--]+" ");
+    }
+    void peek()
+    {
+        if(top == -1)
+        {
+            System.out.println("STACK UNDERFLOW");
+            return;
+        }
+        System.out.println(arr[top]+" ");
+    }
+    void display()
+    {
+        if(top == -1)
+        {
+            System.out.println("STACK UNDERFLOW");
+            return;
+        }
+        for(int i = top; i>=0; i--)
+        System.out.print(arr[i]+" ");
+        System.out.println();
+    }
+}
+class Main
+{
+    public static void main (String[] args) {
+        Scanner x = new Scanner(System.in);
+        int n = x.nextInt();
+        Stack ob = new Stack(n);
+        while(true)
+        {
+            System.out.println("1. PUSH");
+            System.out.println("2. POP");
+            System.out.println("3. PEEK");
+            System.out.println("4. DISPLAY");
+            System.out.println("5. EXIT");
+            System.out.println("Enter your choice");
+            int c = x.nextInt();
+            switch(c)
+            {
+                case 1:
+                    System.out.println("enter no");
+                    int p = x.nextInt();
+                    ob.push(p);
+                    break;
+                case 2:
+                    ob.pop();
+                    break;
+                case 3:
+                    ob.peek();
+                    break;
+                case 4:
+                    ob.display();
+                    break;
+                case 5:
+                    return;
+                default:
+                    System.out.println("INVALID CHOICE");            
+                    break;
+            }
+        }
+    }
+}
+
+3
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+3
+STACK UNDERFLOW
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+2
+UNDERFLOW
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+2
+UNDERFLOW
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+1
+enter no
+1
+1 
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+2 1
+enter no
+2
+2 
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
+3
+2 
+1. PUSH
+2. POP
+3. PEEK
+4. DISPLAY
+5. EXIT
+Enter your choice
