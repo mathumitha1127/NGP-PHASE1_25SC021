@@ -1,0 +1,149 @@
+queue with linked list
+import java.util.*;
+
+class Node {
+    int data;
+    Node next;
+
+    Node(int d) {
+        this.data = d;
+        this.next = null;
+    }
+}
+
+class Queue {
+    Node front, rear;
+
+    Queue() {
+        front = null;
+        rear = null;
+    }
+
+    void enqueue(int d) {
+        Node n = new Node(d);
+
+        if (rear == null) {
+            front = n;
+            rear = n;
+        }
+        else {
+            rear.next = n;
+            rear = n;
+        }
+
+        System.out.print("Inserted: " + d);
+    }
+
+    void dequeue() {
+        if (front == null) {
+            System.out.print("Queue is Empty");
+            return;
+        }
+
+        System.out.print("Deleted: " + front.data);
+        front = front.next;
+
+        if (front == null) {
+            rear = null;
+        }
+    }
+
+    void display() {
+        if (front == null) {
+            System.out.print("Queue is Empty");
+            return;
+        }
+
+        Node temp = front;
+
+        System.out.print("Queue Elements: ");
+
+        while (temp != null) {
+            System.out.print(temp.data + " ");
+            temp = temp.next;
+        }
+    }
+}
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        Queue q = new Queue();
+
+        int ch, d;
+
+        do {
+            System.out.println("\n1.Enqueue");
+            System.out.println("2.Dequeue");
+            System.out.println("3.Display");
+            System.out.println("4.Exit");
+
+            System.out.print("Enter your choice: ");
+            ch = sc.nextInt();
+
+            switch (ch) {
+                case 1:
+                    System.out.print("Enter the element: ");
+                    d = sc.nextInt();
+                    q.enqueue(d);
+                    break;
+
+                case 2:
+                    q.dequeue();
+                    break;
+
+                case 3:
+                    q.display();
+                    break;
+
+                case 4:
+                    System.out.print("Exit");
+                    break;
+
+                default:
+                    System.out.print("Invalid Choice");
+            }
+
+        } while (ch != 4);
+    }
+}
+
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter your choice: 6 7
+Invalid Choice
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter your choice: 1
+Enter the element: 34 45
+Inserted: 34
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter your choice: Invalid Choice
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter your choice: 2
+Deleted: 34
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter your choice: 3
+Queue is Empty
+1.Enqueue
+2.Dequeue
+3.Display
+4.Exit
+Enter your choice: 4
+Exit
+=============================================================================
+Reverse the string by stackkkk
