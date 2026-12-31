@@ -146,4 +146,80 @@ Queue is Empty
 Enter your choice: 4
 Exit
 =============================================================================
-Reverse the string by stackkkk
+2.REVERSE AN STRING USING ARRAY STACK
+
+import java.util.*;
+class Stack{
+    char arr[];
+    int top;
+    int n;
+    Stack(int size){
+        this.top=-1;
+        this.arr=new char[size];
+        this.n=size;
+    }
+    void push(char ch){
+        arr[++top]=ch;
+    }
+    void display(){
+        for(int i=top;i>=0;i--){
+            System.out.print(arr[i]);
+        }
+    }
+}
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+String s= sc.nextLine();
+int l =s.length();
+Stack ob=new Stack(l);
+for(int i=0;i<l;i++){
+   char ch =s.charAt(i);
+   ob.push(ch);
+}
+ob.display();
+}
+}
+mathu
+uhtam
+=============================================================================================================================================================================================================
+
+import java.util.*;
+class Stack{
+    char arr[];
+    int top;
+    int n;
+    Stack(int size){
+        this.top=-1;
+        this.arr=new char[size];
+        this.n=size;
+    }
+    void push(char ch){
+        arr[++top]=ch;
+    }
+    void display(){
+        for(int i=top;i>=0;i--){
+            System.out.print(arr[i]);
+        }
+    }
+}
+public class Main
+{
+public static void main(String[] args) {
+Scanner sc = new Scanner(System.in);
+int a=sc.nextInt();
+String s=String.valueOf(a);
+int l =s.length();
+Stack ob=new Stack(l);
+for(int i=0;i<l;i++){
+   char ch =s.charAt(i);
+   ob.push(ch);
+}
+ob.display();
+}
+}
+12345
+54321
+============================================
+
